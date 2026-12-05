@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Paddy Khata",
+    "slug": "paddy-khata",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "paddykhata",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.paddykhata.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#14532D"
+      },
+      "package": "com.paddykhata.app",
+      "permissions": [
+        "android.permission.ACCESS_NETWORK_STATE"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
